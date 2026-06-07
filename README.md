@@ -1,4 +1,4 @@
-# Label AI Weekly Content Calendar
+# Rana Mahmod Weekly Content Calendar
 
 Automatically generate a full 7-day social media content plan every Sunday — complete with topics, captions, hashtags, and posting times — then log it to Google Sheets and email the summary to your client.
 
